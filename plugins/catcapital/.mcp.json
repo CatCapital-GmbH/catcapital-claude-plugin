@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "catcapital": {
+      "type": "http",
+      "url": "https://catcapital.ai/mcp"
+    }
+  }
+}

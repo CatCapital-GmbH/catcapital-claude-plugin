@@ -1,0 +1,12 @@
+{
+  "name": "catcapital-plugins",
+  "description": "CatCapital plugins for market research and portfolio management.",
+  "owner": { "name": "CatCapital GmbH" },
+  "plugins": [
+    {
+      "name": "catcapital",
+      "source": "./plugins/catcapital",
+      "description": "Research markets and review your CatCapital portfolios."
+    }
+  ]
+}
