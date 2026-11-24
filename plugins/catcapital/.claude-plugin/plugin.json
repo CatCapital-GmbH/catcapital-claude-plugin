@@ -5,6 +5,7 @@
   "description": "Research stocks, funds, currencies and futures. Review your portfolios, manage watchlists and price alerts, and place simulated orders in your CatCapital demo account.",
   "author": { "name": "CatCapital GmbH", "url": "https://catcapital.ai" },
   "homepage": "https://catcapital.ai",
+  "repository": "https://github.com/CatCapital-GmbH/catcapital-claude-plugin",
   "icon": "./assets/catcapital.png",
   "privacyPolicyUrl": "https://catcapital.ai/legal/#privacypolicy",
   "license": "SEE LICENSE IN LICENSE"

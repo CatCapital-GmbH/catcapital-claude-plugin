@@ -6,6 +6,12 @@ Use CatCapital in Claude to look up stocks and funds, compare companies, search 
 
 Open **Connectors → CatCapital → Connect** to sign in to CatCapital and choose which account permissions to grant. With the corresponding permissions, Claude can show your portfolio positions, update your watchlists, manage price alerts, and create, modify or cancel simulated orders in your CatCapital demo account.
 
+Run the following in Claude Code to install from CatCapital's marketplace.
+
+```text
+/plugin install catcapital --marketplace CatCapital-GmbH/catcapital-claude-plugin
+```
+
 ## Try it
 
 - “Compare Apple's latest regular-session close with its latest after-hours trade. Show the date and time of each price where available.”
