@@ -1,9 +1,15 @@
 # CatCapital for Claude
 
-CatCapital connects Claude to market data and to the portfolios, watchlists, price alerts and demo account you authorize. The [plugin guide](plugins/catcapital/README.md) includes examples and explains which features use your account.
+Screen stocks and funds, investigate unusual market moves, and compare companies using CatCapital data. Link your CatCapital account to run detailed screens and read-only queries, review portfolios, manage watchlists and price alerts, or trade in a simulated account.
 
-To install from GitHub, open **Customize → Plugins → Add → Add marketplace** in Claude, enter `https://github.com/CatCapital-GmbH/catcapital-claude-plugin` and select **CatCapital**. Open the plugin's **Connectors** tab to connect your CatCapital account.
+## Install from GitHub
 
-The marketplace manifest is in `.claude-plugin/marketplace.json`. The plugin folder for Anthropic's directory is `plugins/catcapital`, and the remote MCP server is `https://catcapital.ai/mcp`.
+In Claude, open **Customize → Plugins → Add → Add marketplace**, enter `https://github.com/CatCapital-GmbH/catcapital-claude-plugin`, and select **CatCapital**. Public research works without signing in. For account features, open **Connectors → CatCapital → Connect**.
 
-The bundle uses the [CatCapital plugin license](plugins/catcapital/LICENSE).
+The [plugin guide](plugins/catcapital/README.md) includes example prompts, Claude Code installation instructions, and the tools available with and without a linked account.
+
+## How the plugin connects
+
+The [marketplace](.claude-plugin/marketplace.json) points to [plugins/catcapital](plugins/catcapital). Its [MCP configuration](plugins/catcapital/.mcp.json) connects to `https://catcapital.ai/mcp`. Claude discovers tool descriptions, input schemas and permissions from the server. The [market research](plugins/catcapital/skills/market-research/SKILL.md) and [portfolio review](plugins/catcapital/skills/portfolio-review/SKILL.md) skills guide tool selection.
+
+[CatCapital plugin license](plugins/catcapital/LICENSE)

@@ -1,12 +1,12 @@
 {
   "name": "catcapital-plugins",
-  "description": "CatCapital plugins for market research and portfolio management.",
+  "description": "CatCapital tools for stock and fund screening, market research, portfolios and simulated trading.",
   "owner": { "name": "CatCapital GmbH" },
   "plugins": [
     {
       "name": "catcapital",
       "source": "./plugins/catcapital",
-      "description": "Research markets and review your CatCapital portfolios."
+      "description": "Screen stocks and funds, research market moves, review portfolios and manage simulated orders."
     }
   ]
 }

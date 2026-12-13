@@ -2,23 +2,56 @@
 
 ![CatCapital logo](assets/catcapital.png)
 
-Use CatCapital in Claude to look up stocks and funds, compare companies, search SEC filings, and chart intraday prices for equities, currency pairs and futures. You can ask for a US stock's last reported pre-market or after-hours trade alongside its regular-session data.
+Use CatCapital in Claude to find and screen stocks and funds, compare peers, chart prices, and investigate market moves using news, events and SEC filings. A linked account also lets you review holdings, manage watchlists and alerts, and place simulated orders. All trading in this plugin is simulated.
 
-Open **Connectors → CatCapital → Connect** to sign in to CatCapital and choose which account permissions to grant. With the corresponding permissions, Claude can show your portfolio positions, update your watchlists, manage price alerts, and create, modify or cancel simulated orders in your CatCapital demo account.
+## Get started
 
-Run the following in Claude Code to install from CatCapital's marketplace.
+If you added the CatCapital connector from Claude’s directory, you can start with the public research prompts below. For the plugin with both skills, install from [CatCapital’s GitHub marketplace](https://github.com/CatCapital-GmbH/catcapital-claude-plugin) or run this in Claude Code.
 
 ```text
 /plugin install catcapital --marketplace CatCapital-GmbH/catcapital-claude-plugin
 ```
 
-## Try it
+Open **Connectors → CatCapital → Connect** to sign in and choose which account permissions to grant. Sign-in takes place at `https://auth.catcapital.ai`.
 
-- “Compare Apple's latest regular-session close with its latest after-hours trade. Show the date and time of each price where available.”
+## Try without signing in
+
+- “Find US stocks with positive off-session returns at least 60% of the time over the stored 90-day window. Rank them by mean off-session return.”
+- “Which stocks moved unusually far in either direction this session? Use observations from the last 30 minutes and show their timestamps.”
+- “Compare Apple’s latest regular-session close with its latest after-hours trade. Show when each price was observed.”
 - “Chart EURUSD in 15-minute intervals for the last 24 hours.”
-- “Show my portfolio names and the number of positions in each.”
-- “Which price alerts do I already have?”
+- “Find passages in SEC filings about semiconductor supply risks and link to each filing.”
 
-The plugin sends the arguments needed for each requested tool call to CatCapital at `https://catcapital.ai/mcp`. Results, including any account information you request, return to the Claude conversation. You can also explore the market database catalog and, with a linked account, run supported read-only queries. Account sign-in takes place at `https://auth.catcapital.ai`.
+| Task | Tools |
+| --- | --- |
+| Identify a listing or search by theme | `resolve_asset`, `semantic_asset_search` |
+| Review company or fund data and compare peers | `get_asset_snapshot`, `get_company_peers` |
+| Screen historical performance and unusual session moves | `screen_historical_performance`, `screen_unusual_session_moves` |
+| Check daily prices and intraday charts for equities, FX and futures | `get_market_data`, `get_intraday_chart` |
+| Research news, events and filings | `get_news_headlines`, `get_asset_events`, `sec_filings_semantic_search` |
+| Browse research tables and columns | `list_tables`, `get_table_structure` |
 
-[CatCapital privacy policy](https://catcapital.ai/legal/#privacypolicy) · [Terms of service](https://catcapital.ai/legal/#termsandconditions)
+## With a linked account
+
+- “Find ETFs with an expense ratio of at most 0.30% and rank them by assets under management.”
+- “List my portfolios and the number of positions in each. Show the combined Parqet view separately.”
+- “Which of my alerts have triggered recently, and which are still pending?”
+- “Show my active simulated orders and how many shares are still open.”
+
+| Task | Tools |
+| --- | --- |
+| Screen stocks and funds by fundamentals, valuation or technical indicators | `screen_stocks_and_funds` |
+| Run read-only SQL on published research tables | `run_select` |
+| View portfolio positions | `get_portfolio_positions` |
+| Review watchlists and price alerts | `get_watchlist_items`, `get_price_alerts` |
+| Add or remove watchlist items and manage pending alerts | `update_watchlist_item`, `manage_price_alert` |
+| Review simulated balances, orders and executions | `get_demo_account`, `get_demo_orders`, `get_demo_executions` |
+| Create, modify or cancel simulated orders | `create_demo_order`, `modify_demo_order`, `cancel_demo_order` |
+
+New simulated orders use the Standard demo account. Your investing profile may require approval in the CatCapital app. A request awaiting approval has not created or modified an order.
+
+## Data and privacy
+
+Claude sends the arguments for each requested tool call to `https://catcapital.ai/mcp`. Results, including any account information you request, return to the Claude conversation. Market data can be delayed. Check the observation times when comparing prices.
+
+[Support](https://catcapital.ai/#contact) · [Privacy policy](https://catcapital.ai/legal/#privacypolicy) · [Terms of service](https://catcapital.ai/legal/#termsandconditions)
