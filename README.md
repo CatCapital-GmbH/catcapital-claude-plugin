@@ -1,6 +1,6 @@
 # CatCapital for Claude
 
-Screen stocks and funds, investigate unusual market moves, and compare companies using CatCapital data. Link your CatCapital account to run detailed screens and read-only queries, review portfolios, manage watchlists and price alerts, or trade in a simulated account.
+Screen stocks and funds, compare companies, and check recent headlines using CatCapital data. Link a free or paid CatCapital account to search news and breaking headlines by meaning, run detailed screens and read-only queries, review portfolios, manage watchlists and price alerts, or trade in a simulated account.
 
 ## Install from GitHub
 

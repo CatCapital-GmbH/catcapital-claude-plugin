@@ -1,8 +1,8 @@
 {
   "name": "catcapital",
   "displayName": "CatCapital",
-  "version": "1.1.0",
-  "description": "Screen stocks and funds, chart prices and search SEC filings. Link CatCapital to run read-only research queries, review portfolios, manage watchlists and alerts, and place simulated orders.",
+  "version": "1.2.0",
+  "description": "Screen stocks and funds, chart prices and search SEC filings. Link CatCapital to search news and breaking headlines by meaning, run research queries, review portfolios, manage watchlists and alerts, and place simulated orders.",
   "author": { "name": "CatCapital GmbH", "url": "https://catcapital.ai" },
   "homepage": "https://catcapital.ai",
   "repository": "https://github.com/CatCapital-GmbH/catcapital-claude-plugin",

@@ -6,7 +6,7 @@
     {
       "name": "catcapital",
       "source": "./plugins/catcapital",
-      "description": "Screen stocks and funds, research market moves, review portfolios and manage simulated orders."
+      "description": "Screen stocks and funds, search news and breaking headlines by meaning, review portfolios and manage simulated orders."
     }
   ]
 }
